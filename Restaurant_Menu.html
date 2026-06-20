@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>The Spice Garden – Menu</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Georgia', serif; background: #fdf6ec; color: #2c1a0e; }
+
+    header {
+      background: #2c1a0e;
+      text-align: center; padding: 50px 20px;
+      position: relative; overflow: hidden;
+    }
+    header::before {
+      content: '🌿'; font-size: 120px; opacity: 0.06;
+      position: absolute; top: -10px; left: -20px;
+    }
+    header::after {
+      content: '🌿'; font-size: 120px; opacity: 0.06;
+      position: absolute; bottom: -10px; right: -20px;
+    }
+    .rest-tag { color: #d97706; font-family: 'Segoe UI', sans-serif; font-size: 0.8rem; letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 10px; }
+    header h1 { color: #fef3c7; font-size: 3rem; font-weight: normal; letter-spacing: 0.05em; }
+    header p { color: #92400e; margin-top: 10px; font-style: italic; font-size: 1.05rem; }
+    .hours { color: #d97706; margin-top: 16px; font-family: 'Segoe UI', sans-serif; font-size: 0.85rem; }
+
+    nav {
+      background: #92400e; display: flex; justify-content: center;
+      gap: 0; flex-wrap: wrap;
+    }
+    nav a {
+      color: #fef3c7; text-decoration: none; padding: 14px 28px;
+      font-family: 'Segoe UI', sans-serif; font-size: 0.85rem;
+      letter-spacing: 0.08em; text-transform: uppercase;
+      border-right: 1px solid #7c3400; transition: background 0.2s;
+    }
+    nav a:hover { background: #7c3400; }
+    nav a:last-child { border-right: none; }
+
+    .container { max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+
+    .menu-section { margin-bottom: 50px; }
+    .section-header {
+      text-align: center; margin-bottom: 30px;
+      position: relative;
+    }
+    .section-header h2 {
+      font-size: 1.6rem; color: #92400e; display: inline-block;
+      padding: 0 20px; background: #fdf6ec; position: relative; z-index: 1;
+    }
+    .section-header::before {
+      content: ''; position: absolute; top: 50%; left: 0; right: 0;
+      height: 1px; background: #d97706; z-index: 0;
+    }
+    .section-emoji { font-size: 1.4rem; margin-right: 8px; }
+
+    .menu-items { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .menu-item {
+      background: white; border-radius: 10px; padding: 20px;
+      border: 1px solid #fde68a; display: flex; gap: 14px;
+      align-items: flex-start; transition: box-shadow 0.2s;
+    }
+    .menu-item:hover { box-shadow: 0 4px 16px rgba(217,119,6,0.12); }
+    .item-emoji { font-size: 2.2rem; flex-shrink: 0; }
+    .item-info { flex: 1; }
+    .item-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+    .item-name { font-size: 1rem; font-weight: bold; color: #2c1a0e; }
+    .item-price { color: #92400e; font-weight: 700; font-size: 1rem; white-space: nowrap; font-family: 'Segoe UI', sans-serif; }
+    .item-desc { color: #6b4c2a; font-size: 0.82rem; margin-top: 5px; line-height: 1.5; font-style: italic; }
+    .badge { display: inline-block; font-size: 0.68rem; padding: 2px 8px; border-radius: 4px; margin-top: 8px; font-family: 'Segoe UI', sans-serif; font-style: normal; }
+    .badge.veg { background: #d1fae5; color: #065f46; }
+    .badge.spicy { background: #fee2e2; color: #991b1b; }
+    .badge.popular { background: #fef3c7; color: #92400e; }
+
+    footer {
+      background: #2c1a0e; color: #92400e;
+      text-align: center; padding: 28px;
+      font-size: 0.85rem; font-family: 'Segoe UI', sans-serif;
+    }
+    footer p { margin-bottom: 4px; }
+    footer .tagline { color: #d97706; font-style: italic; }
+
+    @media (max-width: 640px) {
+      .menu-items { grid-template-columns: 1fr; }
+      header h1 { font-size: 2rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="rest-tag">Est. 2010 · Fine Dining</div>
+  <h1>🌿 The Spice Garden</h1>
+  <p>Authentic flavours crafted with love and tradition</p>
+  <div class="hours">📍 123 Main Street · ⏰ Open: 11AM – 11PM Daily</div>
+</header>
+
+<nav>
+  <a href="#starters">Starters</a>
+  <a href="#mains">Main Course</a>
+  <a href="#breads">Breads</a>
+  <a href="#desserts">Desserts</a>
+  <a href="#drinks">Drinks</a>
+</nav>
+
+<div class="container">
+
+  <div class="menu-section" id="starters">
+    <div class="section-header"><h2><span class="section-emoji">🥗</span>Starters</h2></div>
+    <div class="menu-items">
+      <div class="menu-item">
+        <div class="item-emoji">🥟</div>
+        <div class="item-info">
+          <div class="item-top"><div class="item-name">Veg Samosa (4 pcs)</div><div class="item-price">₹120</div></div>
+          <div class="item-desc">Crispy pastry filled with spiced potatoes and peas</div>
+          <span class="badge veg">🟢 Veg</span><span class="badge popular" style="margin-left:6px">⭐ Popular</span>
+        </div>
+      </div>
+      <div class="menu-item">
+        <div class="item-emoji">🍗</div>
+        <div class="item-info">
+          <div class="item-top"><div class="item-name">Chicken Tikka</div><div class="item-price">₹280</div></div>
+          <div class="item-desc">Tender chicken marinated in yoghurt and spices, chargrilled</div>
+          <span class="badge spicy">🌶️ Spicy</span>
+        </div>
+      </div>
+      <div class="menu-item">
+        <div class="item-emoji">🧅</div>
+        <div class="item-info">
+          <div class="item-top"><div class="item-name">Onion Bhaji</div><div class="item-price">₹100</div></div>
+          <div class="item-desc">Golden fried onion fritters with mint chutney</div>
+          <span class="badge veg">🟢 Veg</span>
+        </div>
+      </div>
+      <div class="menu-item">
+        <div class="item-emoji">🍢</div>
+        <div class="item-info">
+          <div class="item-top"><div class="item-name">Seekh Kebab</div><div class="item-price">₹320</div></div>
+          <div class="item-desc">Minced lamb with herbs, grilled on skewers</div>
+          <span class="badge spicy">🌶️ Spicy</span><span class="badge popular" style="margin-left:6px">⭐ Popular</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="menu-section" id="mains">
+    <div class="section-header"><h2><span class="section-emoji">🍛</span>Main Course</h2></div>
+    <div class="menu-items">
+      <div class="menu-item">
+        <div class="item-emoji">🫕</div>
+        <div class="item-info">
+          <div class="item-top"><div class="item-name">Butter Chicken</div><div class="item-price">₹350</div></div>
+          <div class="item-desc">Creamy tomato-based curry with tender chicken pieces</div>
+          <span class="badge popular">⭐ Best Seller</span>
+        </div>
+      </div>
+      <div class="menu-item">
+        <div class="item-emoji">🥘</div>
+        <div class="item-info">
+          <div class="item-top"><div class="item-name">Paneer Makhani</div><div class="item-price">₹300</div></div>
+          <div class="item-desc">Fresh cottage cheese in rich buttery tomato gravy</div>
+          <span class="badge veg">🟢 Veg</span>
+        </div>
+      </div>
+      <div class="menu-item">
+        <div class="item-emoji">🍚</div>
+        <div class="item-info">
+          <div class="item-top"><div class="item-name">Vegetable Biryani</div><div class="item-price">₹260</div></div>
+          <div class="item-desc">Fragrant basmati rice with seasonal vegetables & saffron</div>
+          <span class="badge veg">🟢 Veg</span>
+        </div>
+      </div>
+      <div class="menu-item">
+        <div class="item-emoji">🍖</div>
+        <div class="item-info">
+          <div class="item-top"><div class="item-name">Lamb Rogan Josh</div><div class="item-price">₹420</div></div>
+          <div class="item-desc">Kashmiri style slow-cooked lamb in aromatic spices</div>
+          <span class="badge spicy">🌶️ Spicy</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="menu-section" id="desserts">
+    <div class="section-header"><h2><span class="section-emoji">🍮</span>Desserts</h2></div>
+    <div class="menu-items">
+      <div class="menu-item">
+        <div class="item-emoji">🍮</div>
+        <div class="item-info">
+          <div class="item-top"><div class="item-name">Gulab Jamun (2 pcs)</div><div class="item-price">₹120</div></div>
+          <div class="item-desc">Soft milk-solid balls soaked in rose-flavoured sugar syrup</div>
+          <span class="badge veg">🟢 Veg</span>
+        </div>
+      </div>
+      <div class="menu-item">
+        <div class="item-emoji">🍨</div>
+        <div class="item-info">
+          <div class="item-top"><div class="item-name">Mango Kulfi</div><div class="item-price">₹150</div></div>
+          <div class="item-desc">Traditional Indian ice cream with real mango pulp</div>
+          <span class="badge popular">⭐ Popular</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <p>📞 +91 98765 43210 · 📧 contact@spicegarden.com</p>
+  <p class="tagline">"Where every meal is a celebration"</p>
+  <p style="margin-top:10px">&copy; 2025 The Spice Garden · All rights reserved</p>
+</footer>
+
+</body>
+</html>
